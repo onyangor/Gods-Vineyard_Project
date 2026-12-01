@@ -1,3 +1,5 @@
+# Live Demo : https://gods-vineyard-project.vercel.app
+
 See HOW-TO-UPDATE.md for a plain-language guide to changing text, photos, events and more.
 # God's Vineyard Church Website
 
@@ -105,6 +107,7 @@ Command-line alternative: `npm i -g vercel`, then run `vercel` in the project fo
 | Latest sermons | Automatic from YouTube once live (no editing). See below |
 | Phone, WhatsApp, times, Sunday program, social links | `src/data/site.js` |
 After any change on your computer run `npm run site`; on Vercel just commit the change.
+
 
 ## How the YouTube videos load by themselves
 The Home and Sermons pages ask `/api/sermons` for your latest videos each time. It reads your channel's public feed (the 15 newest videos), so new uploads appear with nothing to edit and no key. Adding a `YOUTUBE_API_KEY` makes it list EVERY video on the channel. The "Every message in one player" box at the bottom of the Sermons page also plays all uploads, old and new. Events cannot be pulled from Facebook automatically (Facebook does not allow it), so events are added in `src/data/events.js`, but past events hide themselves.
