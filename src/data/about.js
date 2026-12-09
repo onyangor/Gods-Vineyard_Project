@@ -13,8 +13,8 @@ export const history = [
 
 // Founders section. Add or remove people freely.
 export const founders = [
-  { name: "[Founder name]", role: "Founder", bio: "[Short biography.]", photo: "" },
-  { name: "[Co-founder name]", role: "Co-founder", bio: "[Short biography.]", photo: "" },
+  { name: "Pastor Dave", role: "Founder", bio: "[Short biography.]", photo: "" },
+  { name: "Pastor Brenda", role: "Co-founder", bio: "[Short biography.]", photo: "" },
 ];
 
 // Church leadership section (pastors, keynote speaker, elders, ministry leaders...).
@@ -29,11 +29,29 @@ export const vision = "To be a Christ-centred family of faith where lives are tr
 
 export const mission = "To share the Gospel of Jesus Christ, nurture spiritual growth through prayer, worship and the teaching of God's Word, and build a loving community where people support, encourage and serve one another.";
 
+
 export const beliefs = [
-  { title: "The Bible", text: "[Statement of belief about Scripture.]" },
-  { title: "God", text: "[Statement of belief about the Trinity.]" },
-  { title: "Salvation", text: "[Statement of belief about salvation through Jesus Christ.]" },
-  { title: "The Church", text: "[Statement of belief about the church and community.]" },
+  {
+    title: "The Bible",
+    text: "We value the Word of God as our guide for faith, spiritual growth and daily living."
+  },
+  {
+    title: "God",
+    text: "We believe in God and seek to honour Him through worship, prayer and the way we live."
+  },
+  {
+    title: "Salvation",
+    text: "We believe in Jesus Christ and share His message of love, grace and salvation."
+  },
+  {
+    title: "The Church",
+    text: "We believe in fellowship, worship and growing together as a community of faith."
+  }
 ];
 
-export const values = ["[Core value 1]", "[Core value 2]", "[Core value 3]", "[Core value 4]"];
+export const values = [
+  "Faith",
+  "Love",
+  "Fellowship",
+  "Prayer"
+];
