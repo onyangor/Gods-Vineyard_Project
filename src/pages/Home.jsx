@@ -47,11 +47,8 @@ export default function Home() {
         <Photo src={images.welcome} alt="Welcome at God's Vineyard" className="split-photo" />
         <div>
           <h2>A warm welcome to God's Vineyard</h2>
-          <p>  At God's Vineyard Sanctuary, we believe that everyone has a place in God's family.
-  We are a community growing together in faith, love and fellowship, where lives are
-  strengthened through God's Word and hearts are encouraged through prayer and worship.
-  Whether you are taking your first steps in faith or have been walking with God for
-  many years, you are welcome to worship, grow and serve with us.</p>
+          <p>  At God's Vineyard Sanctuary, we believe that everyone has a place in God's family.We are a community growing together in fauth, love and fellowship, where lives are strengthened through
+            God's Word and hearts are encouraged through prayer and worship. Whether you are taking your first steps in faith or have been walking with God for many years, you are welcome to worship, grow and serve with us.</p>
           <p>Whether you are new to Kisumu, searching for a church home, or exploring faith for the first time, we are glad you are here.</p>
           <p className="links"><Link to="/about" className="text-link">Read our story</Link> <Link to="/events" className="text-link">See the Sunday schedule</Link></p>
         </div>
