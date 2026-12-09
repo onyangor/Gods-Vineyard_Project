@@ -2,7 +2,7 @@
 export const site = {
   name: "God's Vineyard Sanctuary",
   tagline: "A family of faith in the heart of Kisumu",
-  address: "Near Kenton Tower, Kisumu, Kenya",
+  address: "Opposite Kenton Tower, Kisumu, Kenya",
   phone: "0719 303463",
   email: "[CHURCH EMAIL ADDRESS]",
   // Digits only, country code first, no + or spaces (0797 674 032 becomes 254797674032).
