@@ -32,6 +32,16 @@ function Slide({ slide, active }) {
 
   return (
     <div className={`hero-slide ${active ? "is-active" : ""}`}>
+      {/* Blurred background fills the available width */}
+      <img
+        className="hero-bg"
+        src={slide.image}
+        alt=""
+        aria-hidden="true"
+        onError={() => setFailed(true)}
+      />
+
+      {/* Main photograph remains completely visible */}
       <img
         className="hero-fg"
         src={slide.image}
