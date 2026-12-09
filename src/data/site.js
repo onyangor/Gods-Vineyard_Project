@@ -8,10 +8,22 @@ export const site = {
   // Digits only, country code first, no + or spaces (0797 674 032 becomes 254797674032).
   whatsapp: "254719303463",
   serviceTimes: [
-    { name: "Sunday Service", time: "8 – 1", note: "See the full Sunday program on the Events page" },
-    { name: "Midweek Service", time: "[DAY AND TIME]", note: "[Add details]" },
-    { name: "Prayer Meeting", time: "[DAY AND TIME]", note: "[Add details]" },
-  ],
+  {
+    name: "Sunday Service",
+    time: "8:00 am – 1:00 pm",
+    note: "Join us for worship, prayer, fellowship and the Word of God."
+  },
+  {
+    name: "Midweek Service",
+    time: "Schedule to be confirmed",
+    note: "Contact the church for details."
+  },
+  {
+    name: "Prayer Meeting",
+    time: "Schedule to be confirmed",
+    note: "Contact the church for prayer meeting details."
+  }
+],
   // Google Maps embed. Works without an API key; replace with the exact church pin when you have it.
   mapEmbed: "https://www.google.com/maps?q=Kenton+Tower+Kisumu+Kenya&output=embed",
   mapLink: "https://www.google.com/maps/search/?api=1&query=Kenton+Tower+Kisumu+Kenya",
@@ -52,10 +64,10 @@ export const slideSeconds = 6; // time each picture stays on screen
 // SUNDAY PROGRAM (shown on the Events page), copied from your service program poster.
 // Times are written exactly as on the poster. Edit, add or remove lines freely.
 export const sundaySchedule = [
-  { time: "8 – 9", title: "Intercessory", note: "" },
-  { time: "9 – 10", title: "Discipleship classes", note: "" },
-  { time: "10 – 11", title: "Praise and worship", note: "" },
-  { time: "11 – 1", title: "Word ministration and Children ministry", note: "" },
+  { time: "8.00 am – 9.00 am", title: "Intercessory", note: "" },
+  { time: "9.00 am – 10.00 am", title: "Discipleship classes", note: "" },
+  { time: "10.00 am – 11.00 am", title: "Praise and worship", note: "" },
+  { time: "11.00am – 1.00 pm", title: "Word ministration and Children ministry", note: "" },
 ];
 
 // ===== VIDEO SETTINGS =====
