@@ -353,9 +353,9 @@ p { margin: 0 0 1em; max-width: 68ch; }
 .hero .hero-controls {
   position: absolute;
   z-index: 5;
-  top: 1.2rem;
   right: 1.5rem;
-  bottom: auto;
+  bottom: 1.2rem;
+  top: auto;
   left: auto;
 }
 
