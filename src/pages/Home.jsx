@@ -1,12 +1,13 @@
 import { Link } from "react-router-dom";
 import { Clock } from "lucide-react";
 import HeroCarousel from "../components/HeroCarousel";
+import Photo from "../components/Photo";
 import MapEmbed from "../components/MapEmbed";
 import SectionHeading from "../components/SectionHeading";
 import SermonCard from "../components/SermonCard";
 import EventCard from "../components/EventCard";
 import VerseOfWeek from "../components/VerseOfWeek";
-import { site, social, videoSettings } from "../data/site";
+import { site, images, social, videoSettings } from "../data/site";
 import { useSermons } from "../data/sermons";
 import { getUpcomingEvents } from "../data/events";
 import { ministries } from "../data/ministries";
