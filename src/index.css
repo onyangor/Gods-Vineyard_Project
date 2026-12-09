@@ -277,12 +277,14 @@ p { margin: 0 0 1em; max-width: 68ch; }
 .hero-caption h1 { max-width: 28ch; }*/
 /* ===== Compact full-width homepage hero ===== */
 
+/* ===== Compact full-width homepage hero ===== */
+
 .hero {
   display: block;
   position: relative;
-  width: 100vw;
-  max-width: 100vw;
-  margin-left: calc(50% - 50vw);
+  width: 100%;
+  max-width: none;
+  margin-left: 0;
   min-height: 0;
   background: var(--green-deep);
 }
@@ -291,24 +293,17 @@ p { margin: 0 0 1em; max-width: 68ch; }
   display: none;
 }
 
-/* Compact image area */
 .hero-stage {
   position: relative;
   width: 100%;
-  height: 50vh;
-  min-height: 320px;
-  max-height: 480px;
+  height: clamp(280px, 42vw, 460px);
   overflow: hidden;
   background: var(--green-deep);
 }
 
-
-/* Overlay slides */
 .hero .hero-slide {
   position: absolute;
   inset: 0;
-  width: 100%;
-  height: 100%;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -320,14 +315,27 @@ p { margin: 0 0 1em; max-width: 68ch; }
   opacity: 1;
 }
 
-/* Fill the width while keeping a controlled image height */
+/* Background fills the entire image area */
+.hero-bg {
+  position: absolute;
+  inset: -20px;
+  width: calc(100% + 40px);
+  height: calc(100% + 40px);
+  max-width: none;
+  object-fit: cover;
+  filter: blur(18px) brightness(.55);
+}
+
+/* Foreground shows the complete photograph */
 .hero-fg {
+  position: relative;
+  z-index: 1;
   display: block;
   width: 100%;
   height: 100%;
   max-width: none;
-  object-fit: cover;
-  object-position: center 40%;
+  object-fit: contain;
+  object-position: center;
 }
 
 /* Carousel controls */
@@ -340,11 +348,11 @@ p { margin: 0 0 1em; max-width: 68ch; }
   left: auto;
 }
 
-/* Welcome message directly below the image */
+/* Welcome content below the photograph */
 .hero-caption {
   width: 100%;
   border-top: 4px solid var(--gold);
-  padding: 1.3rem 0 1.8rem;
+  padding: 1.3rem 0 1.6rem;
   background: var(--green-deep);
 }
 
@@ -357,33 +365,39 @@ p { margin: 0 0 1em; max-width: 68ch; }
   max-width: 28ch;
   font-size: clamp(1.7rem, 3vw, 2.5rem);
   line-height: 1.15;
-  margin-bottom: 0.6rem;
+  margin-bottom: .5rem;
 }
 
 .hero-caption p {
   max-width: 75ch;
   font-size: 1rem;
-  line-height: 1.6;
+  line-height: 1.5;
   margin-bottom: 0;
 }
 
-/* Smaller screens */
+.hero-caption .btn-row {
+  margin-top: 1rem;
+}
+
+/* Service information below the hero */
+.service-strip {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+/* Mobile */
 @media (max-width: 600px) {
   .hero-stage {
     height: 280px;
   }
 
-  .hero-fg {
-    object-position: center center;
-  }
-
   .hero .hero-controls {
     right: 1rem;
-    bottom: 0.7rem;
+    bottom: .7rem;
   }
 
   .hero-caption {
-    padding: 1.2rem 0 1.5rem;
+    padding: 1.1rem 0 1.3rem;
   }
 
   .hero-caption h1 {
@@ -391,11 +405,13 @@ p { margin: 0 0 1em; max-width: 68ch; }
   }
 
   .hero-caption p {
-    font-size: 0.92rem;
+    font-size: .92rem;
+  }
+
+  .hero .btn-row .btn {
+    padding: .7rem 1rem;
   }
 }
-
-
 
 /* ===== Events: poster (shown whole) or a green date card ===== */
 .event { grid-template-columns: 200px 1fr; align-items: start; }
