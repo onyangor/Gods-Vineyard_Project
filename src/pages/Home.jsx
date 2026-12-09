@@ -1,6 +1,5 @@
 import { Link } from "react-router-dom";
 import { Clock } from "lucide-react";
-import Photo from "../components/Photo";
 import HeroCarousel from "../components/HeroCarousel";
 import MapEmbed from "../components/MapEmbed";
 import SectionHeading from "../components/SectionHeading";
