@@ -13,13 +13,32 @@ const heroSlides = Object.entries(files)
   });
 
 // One picture. It is shown whole (never cropped) over a soft blurred copy of itself that fills the sides.
-function Slide({ slide, active }) {
+/*function Slide({ slide, active }) {
   const [failed, setFailed] = useState(false);
   if (failed) return null; // missing file: just show the green background
   return (
     <div className={`hero-slide ${active ? "is-active" : ""}`}>
       <img className="hero-bg" src={slide.image} alt="" aria-hidden="true" onError={() => setFailed(true)} />
       <img className="hero-fg" src={slide.image} alt={active ? slide.alt : ""} onError={() => setFailed(true)} />
+    </div>
+  );
+}*/
+
+// Each picture is displayed once, without cropping.
+function Slide({ slide, active }) {
+  const [failed, setFailed] = useState(false);
+
+  if (failed) return null;
+
+  return (
+    <div className={`hero-slide ${active ? "is-active" : ""}`}>
+      <img
+        className="hero-fg"
+        src={slide.image}
+        alt={active ? slide.alt : ""}
+        aria-hidden={!active}
+        onError={() => setFailed(true)}
+      />
     </div>
   );
 }
