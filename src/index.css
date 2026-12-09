@@ -285,10 +285,9 @@ p { margin: 0 0 1em; max-width: 68ch; }
 .hero {
   display: block;
   position: relative;
-  width: 100vw;
-  max-width: 100vw;
-  margin-left: calc(50% - 50vw);
-  margin-right: calc(50% - 50vw);
+  width: 100%;
+  max-width: none;
+  margin: 0;
   min-height: 0;
   background: var(--green-deep);
   color: var(--white);
@@ -303,8 +302,8 @@ p { margin: 0 0 1em; max-width: 68ch; }
 .hero-stage {
   position: relative;
   width: 100%;
-  height: min(78svh, 720px);
-  min-height: 560px;
+  height: clamp(420px, 78svh, 720px);
+  min-height: 420px;
   overflow: hidden;
   background: var(--green-deep);
 }
@@ -411,16 +410,14 @@ p { margin: 0 0 1em; max-width: 68ch; }
 /* Tablets and mobile screens */
 @media (max-width: 768px) {
   .hero {
-    width: 100vw;
-    max-width: 100vw;
-    margin-left: calc(50% - 50vw);
-    margin-right: calc(50% - 50vw);
+    width: 100%;
+    max-width: none;
+    margin: 0;
   }
 
-  .hero-stage {
-    height: calc(100svh - 72px);
-    min-height: 560px;
-    max-height: 760px;
+.hero-stage {
+    height: clamp(420px, 78svh, 680px);
+    min-height: 420px;
   }
 
   .hero-bg {
