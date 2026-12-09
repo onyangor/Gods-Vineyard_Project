@@ -295,7 +295,9 @@ p { margin: 0 0 1em; max-width: 68ch; }
 .hero-stage {
   position: relative;
   width: 100%;
-  height: clamp(190px, 32vh, 280px);
+  height: 50vh;
+  min-height: 320px;
+  max-height: 480px;
   overflow: hidden;
   background: var(--green-deep);
 }
