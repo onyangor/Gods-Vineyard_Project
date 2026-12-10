@@ -1,7 +1,7 @@
 // Home page cover: photos fade one after another and ALWAYS fill the whole cover (no empty bars, no blurred sides).
 // The welcome text (the children passed in from Home.jsx) is always visible without scrolling:
 //   - on phones/tablets it sits in a green band right under the photo
-//   - on laptops/desktops it sits over the bottom of the photo
+//   - on laptops/desktops it sits in a panel on the left, beside the photo (never over anyone's face)
 import { useEffect, useState } from "react";
 import { ChevronLeft, ChevronRight, Pause, Play } from "lucide-react";
 import { slideSeconds } from "../data/site";
