@@ -42,7 +42,7 @@ export default function Home() {
         </div>
       </div>
 
-     /* {/* Welcome message (replace images/welcome.jpg to change the photo) */}
+      {/* Welcome message (replace images/welcome.jpg to change the photo) */}
       <section className="section container split">
         <Photo src={images.welcome} alt="Welcome at God's Vineyard" className="split-photo" />
         <div>
@@ -52,7 +52,7 @@ export default function Home() {
           <p>Whether you are new to Kisumu, searching for a church home, or exploring faith for the first time, we are glad you are here.</p>
           <p className="links"><Link to="/about" className="text-link">Read our story</Link> <Link to="/events" className="text-link">See the Sunday schedule</Link></p>
         </div>
-      </section>*/
+      </section>
 
       {/* Bible verse that changes weekly (edit src/data/verses.js) */}
       <VerseOfWeek />
