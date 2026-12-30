@@ -9,9 +9,19 @@
 //
 // Example (remove the // at the start of each line to use it):
 // { title: "Christmas Service", date: "2026-12-25", time: "9:00 am", location: "Near Kenton Tower, Kisumu", description: "Join us to celebrate together.", poster: "/events/christmas.jpg" },
-export const events = [
+/*export const events = [
   // This sample only shows while you are editing on your computer. It hides itself on the live site.
   { title: "[Event name]", date: "[Date]", time: "[Time]", location: "[Venue]", description: "[Short description of the event.]" },
+];*/
+export const events = [
+  {
+    title: "Crossover Kesha 2026/2027",
+    date: "2026-12-31",
+    time: "10:00 PM till morning",
+    location: "God's Vineyard Sanctuary",
+    description: "Join us for a night of thanksgiving, worship, prayer and the Word as we cross into 2027 in God's presence.",
+    poster: "/events/crossover-2027.jpeg"
+  },
 ];
 
 // ---- You do not need to edit below this line ----
