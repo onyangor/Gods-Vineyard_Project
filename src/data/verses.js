@@ -91,8 +91,25 @@ export const verses = [
 
 export const pinnedVerse = null; // for example 0 to always show the first verse; null = changes weekly
 
-// ---- You do not need to edit below this line ----
+
+// ---- Automatic weekly verse rotation ----
+export function getVerseOfTheWeek() {
+  const startDate = new Date("2026-12-30T00:00:00+03:00").getTime();
+  const oneWeek = 7 * 24 * 60 * 60 * 1000;
+
+  const elapsedWeeks = Math.max(
+    0,
+    Math.floor((Date.now() - startDate) / oneWeek)
+  );
+
+  const selectedIndex = pinnedVerse ?? (elapsedWeeks % verses.length);
+
+  return verses[selectedIndex];
+}
+
+
+/*// ---- You do not need to edit below this line ----
 export function getVerseOfTheWeek() {
   const weekNumber = Math.floor(Date.now() / (7 * 24 * 60 * 60 * 1000)); // counts weeks since 1970
   return verses[pinnedVerse ?? weekNumber % verses.length];
-}
+}*/
